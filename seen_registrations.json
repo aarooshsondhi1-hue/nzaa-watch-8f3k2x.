@@ -13,11 +13,11 @@
   },
   "ZK-NNB": {
     "first_seen": "2026-07-15",
-    "count": 181
+    "count": 182
   },
   "ZK-NNG": {
     "first_seen": "2026-07-15",
-    "count": 199
+    "count": 200
   },
   "A7-BEK": {
     "first_seen": "2026-07-15",
@@ -37,7 +37,7 @@
   },
   "VH-VZK": {
     "first_seen": "2026-07-15",
-    "count": 33
+    "count": 34
   },
   "B-16336": {
     "first_seen": "2026-07-15",
@@ -61,11 +61,11 @@
   },
   "ZK-NNE": {
     "first_seen": "2026-07-15",
-    "count": 161
+    "count": 162
   },
   "ZK-NND": {
     "first_seen": "2026-07-15",
-    "count": 197
+    "count": 198
   },
   "ZK-NNF": {
     "first_seen": "2026-07-15",
@@ -173,7 +173,7 @@
   },
   "ZK-OXL": {
     "first_seen": "2026-07-15",
-    "count": 243
+    "count": 244
   },
   "VH-VGR": {
     "first_seen": "2026-07-15",
@@ -621,7 +621,7 @@
   },
   "ZK-OAB": {
     "first_seen": "2026-07-16",
-    "count": 250
+    "count": 251
   },
   "ZK-IXD": {
     "first_seen": "2026-07-16",
@@ -1013,7 +1013,7 @@
   },
   "DQ-FJT": {
     "first_seen": "2026-07-16",
-    "count": 24
+    "count": 25
   },
   "VH-XZN": {
     "first_seen": "2026-07-16",
@@ -1269,11 +1269,11 @@
   },
   "B-30CE": {
     "first_seen": "2026-07-18",
-    "count": 19
+    "count": 20
   },
   "VH-ZNJ": {
     "first_seen": "2026-07-18",
-    "count": 24
+    "count": 25
   },
   "ZK-TNZ": {
     "first_seen": "2026-07-18",
@@ -1449,7 +1449,7 @@
   },
   "VH-XZO": {
     "first_seen": "2026-07-19",
-    "count": 47
+    "count": 48
   },
   "VH-VZU": {
     "first_seen": "2026-07-19",
@@ -1509,7 +1509,7 @@
   },
   "VH-VGF": {
     "first_seen": "2026-07-19",
-    "count": 123
+    "count": 124
   },
   "N27015": {
     "first_seen": "2026-07-19",
@@ -4173,7 +4173,7 @@
   },
   "9V-SKP": {
     "first_seen": "2026-10-25",
-    "count": 10
+    "count": 11
   },
   "CC-BBJ": {
     "first_seen": "2026-10-25",
@@ -4601,6 +4601,10 @@
   },
   "A7-BTD": {
     "first_seen": "2026-12-01",
+    "count": 1
+  },
+  "B-LXC": {
+    "first_seen": "2026-12-02",
     "count": 1
   }
 }
