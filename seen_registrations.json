@@ -777,7 +777,7 @@
   },
   "VH-RAN": {
     "first_seen": "2026-07-16",
-    "count": 101
+    "count": 102
   },
   "ZK-OXJ": {
     "first_seen": "2026-07-16",
@@ -4620,6 +4620,10 @@
     "count": 1
   },
   "C-FRSA": {
+    "first_seen": "2026-12-03",
+    "count": 1
+  },
+  "N667FX": {
     "first_seen": "2026-12-03",
     "count": 1
   }
