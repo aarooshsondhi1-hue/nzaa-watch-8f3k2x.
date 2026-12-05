@@ -777,7 +777,7 @@
   },
   "VH-RAN": {
     "first_seen": "2026-07-16",
-    "count": 102
+    "count": 103
   },
   "ZK-OXJ": {
     "first_seen": "2026-07-16",
@@ -1365,7 +1365,7 @@
   },
   "9V-SFI": {
     "first_seen": "2026-07-18",
-    "count": 12
+    "count": 13
   },
   "9M-MTH": {
     "first_seen": "2026-07-18",
@@ -2793,7 +2793,7 @@
   },
   "9M-MNM": {
     "first_seen": "2026-08-01",
-    "count": 9
+    "count": 10
   },
   "B-LXM": {
     "first_seen": "2026-08-01",
@@ -4632,6 +4632,10 @@
     "count": 1
   },
   "C-FRTU": {
+    "first_seen": "2026-12-05",
+    "count": 1
+  },
+  "VH-VFX": {
     "first_seen": "2026-12-05",
     "count": 1
   }
