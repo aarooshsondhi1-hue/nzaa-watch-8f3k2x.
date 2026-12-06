@@ -65,7 +65,7 @@
   },
   "ZK-NND": {
     "first_seen": "2026-07-15",
-    "count": 202
+    "count": 203
   },
   "ZK-NNF": {
     "first_seen": "2026-07-15",
@@ -621,7 +621,7 @@
   },
   "ZK-OAB": {
     "first_seen": "2026-07-16",
-    "count": 260
+    "count": 261
   },
   "ZK-IXD": {
     "first_seen": "2026-07-16",
@@ -1601,7 +1601,7 @@
   },
   "VH-XZH": {
     "first_seen": "2026-07-19",
-    "count": 52
+    "count": 53
   },
   "ZK-ECJ": {
     "first_seen": "2026-07-19",
@@ -1637,7 +1637,7 @@
   },
   "VH-XZP": {
     "first_seen": "2026-07-20",
-    "count": 59
+    "count": 60
   },
   "9M-MTB": {
     "first_seen": "2026-07-20",
@@ -2677,7 +2677,7 @@
   },
   "VH-VFJ": {
     "first_seen": "2026-07-29",
-    "count": 41
+    "count": 42
   },
   "ZK-EYT": {
     "first_seen": "2026-07-30",
@@ -2729,7 +2729,7 @@
   },
   "VH-VFP": {
     "first_seen": "2026-07-30",
-    "count": 44
+    "count": 45
   },
   "9V-SWB": {
     "first_seen": "2026-07-30",
@@ -4648,6 +4648,10 @@
     "count": 1
   },
   "N878BG": {
+    "first_seen": "2026-12-06",
+    "count": 1
+  },
+  "C-FNOI": {
     "first_seen": "2026-12-06",
     "count": 1
   }
