@@ -621,7 +621,7 @@
   },
   "ZK-OAB": {
     "first_seen": "2026-07-16",
-    "count": 261
+    "count": 262
   },
   "ZK-IXD": {
     "first_seen": "2026-07-16",
@@ -3809,7 +3809,7 @@
   },
   "N209UA": {
     "first_seen": "2026-09-06",
-    "count": 1
+    "count": 2
   },
   "HL8734": {
     "first_seen": "2026-09-06",
@@ -4656,6 +4656,10 @@
     "count": 1
   },
   "VH-VGQ": {
+    "first_seen": "2026-12-06",
+    "count": 1
+  },
+  "A6-EUV": {
     "first_seen": "2026-12-06",
     "count": 1
   }
