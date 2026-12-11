@@ -105,7 +105,7 @@
   },
   "ZK-OKN": {
     "first_seen": "2026-07-15",
-    "count": 151
+    "count": 152
   },
   "VH-EBS": {
     "first_seen": "2026-07-15",
@@ -149,7 +149,7 @@
   },
   "ZK-OXM": {
     "first_seen": "2026-07-15",
-    "count": 197
+    "count": 198
   },
   "B-7898": {
     "first_seen": "2026-07-15",
@@ -197,7 +197,7 @@
   },
   "ZK-OXD": {
     "first_seen": "2026-07-15",
-    "count": 285
+    "count": 286
   },
   "ZK-OXI": {
     "first_seen": "2026-07-15",
@@ -273,7 +273,7 @@
   },
   "ZK-OYB": {
     "first_seen": "2026-07-15",
-    "count": 342
+    "count": 343
   },
   "ZK-OJQ": {
     "first_seen": "2026-07-15",
@@ -421,7 +421,7 @@
   },
   "VH-VFH": {
     "first_seen": "2026-07-16",
-    "count": 107
+    "count": 108
   },
   "VH-VZR": {
     "first_seen": "2026-07-16",
@@ -785,7 +785,7 @@
   },
   "ZK-NHF": {
     "first_seen": "2026-07-16",
-    "count": 141
+    "count": 142
   },
   "NZ3401": {
     "first_seen": "2026-07-16",
@@ -1165,7 +1165,7 @@
   },
   "ZK-OKW": {
     "first_seen": "2026-07-17",
-    "count": 121
+    "count": 122
   },
   "VH-VFK": {
     "first_seen": "2026-07-17",
@@ -2109,7 +2109,7 @@
   },
   "B-1468": {
     "first_seen": "2026-07-24",
-    "count": 23
+    "count": 24
   },
   "B-18918": {
     "first_seen": "2026-07-24",
@@ -2677,7 +2677,7 @@
   },
   "VH-VFJ": {
     "first_seen": "2026-07-29",
-    "count": 49
+    "count": 50
   },
   "ZK-EYT": {
     "first_seen": "2026-07-30",
@@ -3381,7 +3381,7 @@
   },
   "VH-OYD": {
     "first_seen": "2026-08-10",
-    "count": 6
+    "count": 7
   },
   "ZK-HHG": {
     "first_seen": "2026-08-10",
@@ -3513,7 +3513,7 @@
   },
   "ZK-OYD": {
     "first_seen": "2026-08-14",
-    "count": 104
+    "count": 105
   },
   "B-1342": {
     "first_seen": "2026-08-14",
@@ -4453,7 +4453,7 @@
   },
   "VH-QPG": {
     "first_seen": "2026-11-20",
-    "count": 2
+    "count": 3
   },
   "N846AN": {
     "first_seen": "2026-11-20",
@@ -4657,7 +4657,7 @@
   },
   "VH-VGQ": {
     "first_seen": "2026-12-06",
-    "count": 8
+    "count": 9
   },
   "A6-EUV": {
     "first_seen": "2026-12-06",
@@ -4701,6 +4701,10 @@
   },
   "N782UA": {
     "first_seen": "2026-12-10",
+    "count": 1
+  },
+  "B-6546": {
+    "first_seen": "2026-12-11",
     "count": 1
   }
 }
