@@ -3549,7 +3549,7 @@
   },
   "VH-OIR": {
     "first_seen": "2026-08-16",
-    "count": 9
+    "count": 10
   },
   "B-2023": {
     "first_seen": "2026-08-16",
@@ -4724,6 +4724,10 @@
     "count": 1
   },
   "C-FVNB": {
+    "first_seen": "2026-12-12",
+    "count": 1
+  },
+  "A7-BAH": {
     "first_seen": "2026-12-12",
     "count": 1
   }
