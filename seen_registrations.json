@@ -1757,7 +1757,7 @@
   },
   "VH-OLQ": {
     "first_seen": "2026-07-20",
-    "count": 18
+    "count": 19
   },
   "B-LQC": {
     "first_seen": "2026-07-20",
@@ -3817,7 +3817,7 @@
   },
   "VH-VGT": {
     "first_seen": "2026-09-12",
-    "count": 12
+    "count": 13
   },
   "VH-X3D": {
     "first_seen": "2026-09-12",
@@ -4061,7 +4061,7 @@
   },
   "A7-BEI": {
     "first_seen": "2026-10-12",
-    "count": 2
+    "count": 3
   },
   "VH-OFL": {
     "first_seen": "2026-10-12",
@@ -4889,7 +4889,7 @@
   },
   "9V-SKM": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "N815AA": {
     "first_seen": "2026-12-27",
@@ -4929,6 +4929,14 @@
   },
   "N510DN": {
     "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "B-LXA": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "9M-MNR": {
+    "first_seen": "2027-01-01",
     "count": 1
   }
 }
